@@ -18,6 +18,7 @@ CURRENT ACTIVITIES⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀�
 ? Developing personal software projects.                 - Software Engineering              - Artificial Intelligence
 ? Learning software architecture and optimization.       - AI-Assisted Programming           - Android Development
                                                          - Desktop Application Development   - Web Development                                                         
-THINK • BUILD • LEARN⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀                      
-```
+THINK • BUILD • LEARN⠀⠀⠀⠀⠀
 Here is a sentence with one $\color{red}{\text{red}}$ word, one $\color{limegreen}{\text{green}}$ word, and one $\color{dodgerblue}{\text{blue}}$ word.
+⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀                      
+```
