@@ -4,7 +4,7 @@ DarkSh3-p | DEVELOPER PROFILE⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 > Location: Philippines ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    ⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⣿⣷⣦⣤⣶⣶⣦⡈⢿⣿⣿⡆ ⣇  ⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 > Education: BS Information Technology⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⡋⠙⢿⣿⣿⣿⣿⣿⡿⠛⢿⡿⠃⣸⣿⣿⠃⣸⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀
 > Development Approach:  AI-Assisted Development ⠀⠀⠀⠀ ⠀⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⠖⠀⣹⣇⣀⣀⣸⠀⣶⣤⣤⣾⣿⣿⠏⢠⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀
- ⠀⠀⠀⠀⠀⠀⠀                  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣅⣠⣾⣿⣿⣿⣿⣿⣦⡈⠻⠿⠟⠋⣁⣴⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀
+ ⠀⠀⠀⠀⠀⠀⠀                  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣅⣠⣾⣿⣿⣿⣿⣿⣦⡈⠻⠿⠟⠋⣁⣴⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀
 DEVELOPMENT PHILOSOPHY⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                          ⠀ ⠀⠀⠀  ⠀⠀⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀⠀⠀⠀⠀
     I use AI to accelerate development, explore ideas,                ⠀⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀
 and solve technical challenges. My focus is on understanding⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
