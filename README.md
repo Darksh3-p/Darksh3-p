@@ -1,13 +1,23 @@
-| | |
-|:--|:--|
-| ${\color{#C792EA}\text{\textbf{DarkSh3ep}}}\ {\color{#546E7A}\vert}\ {\color{#FFCB6B}\text{\textbf{DEVELOPER PROFILE}}}$<br>${\color{#546E7A}\text{>}}\ {\color{#89DDFF}\text{Name:}}\ {\color{#EEFFFF}\text{Jonnel D. Dumahil}}$<br>${\color{#546E7A}\text{>}}\ {\color{#89DDFF}\text{Location:}}\ {\color{#EEFFFF}\text{Philippines}}$<br>${\color{#546E7A}\text{>}}\ {\color{#89DDFF}\text{Education:}}\ {\color{#EEFFFF}\text{BS Information Technology}}$<br>${\color{#546E7A}\text{>}}\ {\color{#89DDFF}\text{Development Approach:}}\ \ \ \ {\color{#C3E88D}\text{AI-Assisted Development}}$<br>&nbsp;<br>${\color{#FFCB6B}\text{\textbf{DEVELOPMENT PHILOSOPHY}}}$<br>${\color{#EEFFFF}\text{I use}}\ {\color{#82AAFF}\text{AI}}\ {\color{#EEFFFF}\text{to}}\ {\color{#C3E88D}\text{accelerate development}}{\color{#EEFFFF}\text{,}}\ {\color{#C792EA}\text{explore ideas}}{\color{#EEFFFF}\text{,}}$<br>${\color{#EEFFFF}\text{and}}\ {\color{#C3E88D}\text{solve technical challenges}}{\color{#EEFFFF}\text{. My focus is on}}\ {\color{#F78C6C}\text{understanding}}$<br>${\color{#F78C6C}\text{what I build}}{\color{#EEFFFF}\text{,}}\ {\color{#89DDFF}\text{improving implementation}}{\color{#EEFFFF}\text{, and turning}}$<br>${\color{#EEFFFF}\text{concepts into}}\ {\color{#C3E88D}\text{practical software}}{\color{#EEFFFF}\text{.}}$<br>&nbsp;<br>${\color{#FFCB6B}\text{\textbf{CURRENT ACTIVITIES}}}$<br>${\color{#C792EA}\text{•}}\ {\color{#EEFFFF}\text{Exploring}}\ {\color{#F78C6C}\text{Rust}}\ {\color{#EEFFFF}\text{and its ecosystem.}}$<br>${\color{#C792EA}\text{•}}\ {\color{#EEFFFF}\text{Building applications with}}\ {\color{#82AAFF}\text{AI-assisted workflows}}{\color{#EEFFFF}\text{.}}$<br>${\color{#C792EA}\text{•}}\ {\color{#EEFFFF}\text{Experimenting with}}\ {\color{#89DDFF}\text{web}}\ {\color{#EEFFFF}\text{and}}\ {\color{#89DDFF}\text{desktop}}\ {\color{#EEFFFF}\text{technologies.}}$<br>${\color{#C792EA}\text{•}}\ {\color{#EEFFFF}\text{Developing}}\ {\color{#C3E88D}\text{personal software projects}}{\color{#EEFFFF}\text{.}}$<br>${\color{#C792EA}\text{•}}\ {\color{#EEFFFF}\text{Learning}}\ {\color{#F78C6C}\text{software architecture}}\ {\color{#EEFFFF}\text{and}}\ {\color{#F78C6C}\text{optimization}}{\color{#EEFFFF}\text{.}}$ | $\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⣾⡟⢁⣤⣶⣿⣿⣿⣷⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⠘⣉⣡⣤⣄⠘⢿⡿⠿⠿⠿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⣿⣷⣦⣤⣶⣶⣦⡈⢿⣿⣿⡆⢰⡄⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⢀⣴⣿⣿⡋⠙⢿⣿⣿⣿⣿⣿⡿⠛⢿⡿⠃⣸⣿⣿⠃⣸⣿⣿⣿⣿⣦⡀⠀}$<br>$\color{gray}\text{⣰⣿⣿⣿⣿⣿⠖⠀⣹⣇⣀⣀⣽⠀⣶⣤⣤⣾⣿⣿⠏⢠⣿⣿⣿⣿⣿⣿⣷⠀}$<br>$\color{gray}\text{⣼⣿⣿⣿⣿⣿⣅⣠⣾⣿⣿⣿⣿⣿⣦⡈⠻⠿⠟⠋⣁⣴⣿⣿⣿⣿⣿⣿⣿⣿}$<br>$\color{gray}\text{⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇}$<br>$\color{gray}\text{⠀⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠛⠁⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠿⢿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀}$<br>$\color{gray}\text{⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀}$ |
-
-${\color{#FFCB6B}\text{\textbf{AREAS OF INTEREST}}}$
-
-| | |
-|:--|:--|
-| ${\color{#546E7A}\text{-}}\ {\color{#C3E88D}\text{Software Engineering}}$ | ${\color{#546E7A}\text{-}}\ {\color{#89DDFF}\text{Artificial Intelligence}}$ |
-| ${\color{#546E7A}\text{-}}\ {\color{#C3E88D}\text{AI-Assisted Programming}}$ | ${\color{#546E7A}\text{-}}\ {\color{#89DDFF}\text{Android Development}}$ |
-| ${\color{#546E7A}\text{-}}\ {\color{#C3E88D}\text{Desktop Application Development}}$ | ${\color{#546E7A}\text{-}}\ {\color{#89DDFF}\text{Web Development}}$ |
-
-${\color{#C792EA}\text{\textbf{THINK}}}\ {\color{#546E7A}\text{•}}\ {\color{#89DDFF}\text{\textbf{BUILD}}}\ {\color{#546E7A}\text{•}}\ {\color{#C3E88D}\text{\textbf{LEARN}}}$
+```
+DarkSh3-p | DEVELOPER PROFILE⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⣾⡟⢁⣤⣶⣿⣿⣿⣷⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+> Name: Jonnel D. Dumahil⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣉⣡⣤⣄⠘⢿⡿⠿⠿⠿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+> Location: Philippines ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    ⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⣿⣷⣦⣤⣶⣶⣦⡈⢿⣿⣿⡆⢰⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+> Education: BS Information Technology⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⡋⠙⢿⣿⣿⣿⣿⣿⡿⠛⢿⡿⠃⣸⣿⣿⠃⣸⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀
+> Development Approach:  AI-Assisted Development ⠀⠀⠀⠀ ⠀⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⠖⠀⣹⣇⣀⣀⣽⠀⣶⣤⣤⣾⣿⣿⠏⢠⣿⣿⣿⣿⣿⣿⣷⠀⠀⠀⠀⠀⠀⠀
+ ⠀⠀⠀⠀⠀⠀⠀                  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣅⣠⣾⣿⣿⣿⣿⣿⣦⡈⠻⠿⠟⠋⣁⣴⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀
+DEVELOPMENT PHILOSOPHY⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                          ⠀ ⠀⠀⠀ ⠀⠀⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⠀⠀⠀⠀⠀⠀
+I use AI to accelerate development, explore ideas,                    ⠀⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀
+and solve technical challenges. My focus is on understanding⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+what I build, improving implementation, and turning⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀    ⠀⠀⠀⠀⠀⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+concepts into practical software.⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀         ⠀⠀⠀⠀⠀⠀      ⠀ ⠀⠀⠀⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    ⠀⠀⠀⠀⠙⠿⢿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+CURRENT ACTIVITIES⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀    ⠀⠀⠀⠀⠀⢹⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+? Exploring Rust and its ecosystem.⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀  ⠀   ⠀⠀⠀⠸⠏
+? Building applications with AI-assisted workflows.
+? Experimenting with web and desktop technologies.       AREAS OF INTEREST
+? Developing personal software projects.                 - Software Engineering              - Artificial Intelligence
+? Learning software architecture and optimization.       - AI-Assisted Programming           - Android Development
+                                                         - Desktop Application Development   - Web Development                                                         
+THINK • BUILD • LEARN⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀                      
+```
+Here is a sentence with one $\color{red}{\text{red}}$ word, one $\color{limegreen}{\text{green}}$ word, and one $\color{dodgerblue}{\text{blue}}$ word.
