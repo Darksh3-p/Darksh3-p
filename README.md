@@ -1,4 +1,4 @@
-
+```
 DarkSh3-p | DEVELOPER PROFILE⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⣾⡟⢁⣤⣶⣿⣿⣿⣷⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 > Name: Jonnel D. Dumahil⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣉⣡⣤⣄⠘⢿⡿⠿⠿⠿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 > Location: Philippines ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    ⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⣿⣷⣦⣤⣶⣶⣦⡈⢿⣿⣿⡆ ⣇  ⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -19,3 +19,4 @@ CURRENT ACTIVITIES⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀�
 ? Learning software architecture and optimization.       - AI-Assisted Programming           - Android Development
                                                          - Desktop Application Development   - Web Development
 THINK • BUILD • LEARN⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀                      
+```
