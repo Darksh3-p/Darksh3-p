@@ -19,4 +19,3 @@ CURRENT ACTIVITIES⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀�
 ? Learning software architecture and optimization.       - AI-Assisted Programming           - Android Development
                                                          - Desktop Application Development   - Web Development
 THINK • BUILD • LEARN⠀⠀⠀⠀⠀⠀⠀⠀⠀   ⠀⠀⠀⠀⠀                      
-
